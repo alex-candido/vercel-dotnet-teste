@@ -6,7 +6,7 @@ Modelo de app stateless na Vercel: **ASP.NET Core 10 (minimal API)** + **Vue 3 (
 |---|---|---|
 | `backend/` | minimal API (`Program.cs`) com Entity Framework Core + Npgsql | Container Runtime, pelo `backend/Dockerfile` (beta) |
 | `frontend/` | Vue 3 + Vite, sem SSR | nativo (framework `vite`) |
-| `vercel.json` | `/api/(.*)` vai para o .NET; o resto, para o Vue | services (beta) |
+| `vercel.json` | `/api/(.*)` vai para o .NET; o resto, para o Vue (com fallback para o `index.html`) | services (beta) |
 
 Rotas de exemplo: `GET /api/status`, `GET /api/hello?nome=...` e `POST /api/visitas` (grava no banco).
 
